@@ -1,0 +1,10 @@
+.card{
+    border: 2px soldi blue;
+    margin: 1rem;
+    padding: 1rem;
+    display: inline-block;
+}
+
+.titulo{
+    color: blue;
+}
